@@ -1,0 +1,74 @@
+/*
+ * Export renderer geometry.
+ *
+ * The caption typography, effects and animations come from the SAME stylesheets the preview uses
+ * (`templateStyles.css`, `keyframes.css`, `localFonts.css`), imported transitively through
+ * `OriginalCaptionRenderer`. Only the stage/layout rules below live here, and they intentionally
+ * mirror the `.video-frame` / `.caption-overlay` rules in `styles/studio.css` so the caption lands at
+ * the same proportional position in both renderers.
+ *
+ * The export frame is the OUTPUT resolution (e.g. 2160x3840). Captions are not laid out in it: they
+ * are rendered in the canonical logical composition (`StageComposition`'s `.logical-composition-canvas`,
+ * e.g. 1080x1920) and scaled with a transform by `outputSize / logicalSize`. That is why the export
+ * viewport size can never change caption proportions.
+ *
+ * The render root is a TRANSPARENT overlay canvas: only the caption layer (and stage overlays such as
+ * vignette / light-leak) is drawn here. FFmpeg composites it over the trimmed source video.
+ */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.video-frame {
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  container-type: size;
+}
+
+.video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.caption-overlay {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  user-select: none;
+  word-break: break-word;
+}
+
+.caption-overlay.is-playing {
+  pointer-events: none;
+}
+
+.caption-overlay.pos-bottom {
+  bottom: 8%;
+}
+
+.caption-overlay.pos-center {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.caption-overlay.pos-top {
+  top: 8%;
+}
+
+.caption-overlay.pos-free {
+  left: 50%;
+  right: auto;
+  translate: -50% -50%;
+  width: max-content;
+  max-width: min(88%, calc(100% - 20px));
+}

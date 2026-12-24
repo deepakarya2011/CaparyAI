@@ -1,0 +1,87 @@
+THIRD-PARTY NOTICES AND ATTRIBUTION
+
+CaparyAI
+Copyright (c) 2026 Deepak Arya. All rights reserved.
+
+CaparyAI is NOT owned exclusively by its third-party dependencies, nor does
+Deepak Arya claim ownership of any third-party libraries, models, fonts, or
+external binaries listed below. Each third-party component retains its own
+copyright and license terms.
+
+===============================================================================
+1. FRONTEND PACKAGES (npm — see frontend/package-lock.json)
+===============================================================================
+
+- react (18.3.1) — MIT License — Meta Platforms, Inc.
+- react-dom (18.3.1) — MIT License — Meta Platforms, Inc.
+- lucide-react (0.468.0) — ISC License — Lucide Contributors
+- vite (5.4.21) — MIT License — Evan You & Vite Contributors
+- vitest (2.1.9) — MIT License — Vitest Contributors
+- @vitejs/plugin-react (4.7.0) — MIT License — Vite Contributors
+- @testing-library/react (16.3.3) — MIT License — Testing Library Contributors
+- jsdom (25.0.1) — MIT License — jsdom Contributors
+
+===============================================================================
+2. BACKEND PACKAGES (Python — see backend/requirements.txt)
+===============================================================================
+
+- fastapi (0.143.3) — MIT License — Sebastián Ramírez
+- uvicorn (0.54.0) — BSD-3-Clause — Encode OSS Ltd.
+- python-multipart (0.0.32) — Apache-2.0 — Andrew Dunham & Contributors
+- pydantic (2.13.4) — MIT License — Samuel Colvin & Pydantic Contributors
+- faster-whisper (1.2.1) — MIT License — SYSTRAN
+- ctranslate2 (4.8.2) — MIT License — OpenNMT / SYSTRAN
+- numpy (2.2.6) — BSD-3-Clause — NumPy Developers
+- google-genai (2.33.0) — Apache-2.0 — Google LLC
+- nvidia-ml-py (13.610.43) — BSD License — NVIDIA Corporation
+- pytest (8.4.2) — MIT License — pytest Contributors
+- httpx (0.28.1) — BSD-3-Clause — Encode OSS Ltd.
+
+===============================================================================
+3. OPTIONAL GPU / EXPORT RUNTIME PACKAGES (installed independently by users)
+===============================================================================
+
+- torch (2.11.0+cu128) — BSD-3-Clause — Meta / PyTorch Contributors
+- playwright (1.64.1) — Apache-2.0 — Microsoft Corporation
+  (Chromium browser binaries are downloaded separately via
+  `playwright install chromium` and are NOT bundled in this repository.)
+
+===============================================================================
+4. EXTERNAL SYSTEM BINARIES (NOT bundled in this repository)
+===============================================================================
+
+- FFmpeg & FFprobe — LGPL-2.1+ / GPL-2.0+ depending on the user's build.
+  CaparyAI invokes FFmpeg and FFprobe as external CLI binaries located on
+  the user's system PATH. Users must obtain FFmpeg independently from an
+  official source (e.g., https://ffmpeg.org/download.html).
+
+===============================================================================
+5. MACHINE-LEARNING MODELS (downloaded at runtime, NOT bundled)
+===============================================================================
+
+- OpenAI Whisper model weights (e.g., large-v3-turbo, small) via Faster-Whisper
+  / Hugging Face Hub — MIT License (OpenAI). Downloaded on first use by the
+  user's machine; NOT committed to this repository.
+- Silero VAD (bundled within faster-whisper) — MIT License — Silero Team.
+
+===============================================================================
+6. GOOGLE FONTS (bundled under backend/assets/fonts/ and frontend/src/templates/fonts/)
+===============================================================================
+
+- Google Fonts families (Anton, Bangers, Bebas Neue, Bricolage Grotesque,
+  Bungee, Caveat, Comfortaa, EB Garamond, Gabarito, IM Fell English, Inter,
+  Inter Tight, Instrument Serif, Gaegu, JetBrains Mono, Lobster, Lora, Manrope,
+  Montserrat, Noto Sans Devanagari, Nunito, Playfair Display, Poppins,
+  Righteous, VT323, and additional catalog families) — licensed under
+  SIL Open Font License 1.1 (OFL-1.1) or Apache-2.0 by Google Fonts and their
+  respective original foundries.
+- Non-redistributable freeware fonts (such as Komika Axis) are NOT bundled in
+  this repository.
+
+===============================================================================
+7. CLOUD API SERVICES (optional, user-supplied key)
+===============================================================================
+
+- Google Gemini API (used only for optional Hindi → Roman Hinglish
+  transliteration when the user supplies their own GEMINI_API_KEY in `.env`).
+  Subject to Google's API Terms of Service.

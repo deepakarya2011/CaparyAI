@@ -1,0 +1,22 @@
+{
+  "id": "neon-pink-sign",
+  "kind": "captions",
+  "name": "Neon pink sign",
+  "preset": {
+    "font": {
+      "family": "Poppins",
+      "weight": 700,
+      "italic": false
+    },
+    "size": 0.07,
+    "y": 0.68,
+    "wordsPerLine": 3,
+    "case": "upper",
+    "shadow": "0 0 0.18em #fff, 0 0 0.45em #ff2e93, 0 0 0.9em #ff2e93",
+    "animIn": "fade",
+    "animDur": 0.2,
+    "karaoke": "color",
+    "activeColor": "#FFD1E8"
+  },
+  "script": "Tonight we go *all out*"
+}

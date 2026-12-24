@@ -1,0 +1,35 @@
+{
+  "id": "tight-serif-italic-emphasis-low",
+  "kind": "captions",
+  "name": "Tight serif, italic emphasis words",
+  "preset": {
+    "font": {
+      "family": "Instrument Serif",
+      "weight": 400,
+      "italic": false
+    },
+    "emphasisFont": {
+      "family": "Instrument Serif",
+      "weight": 400,
+      "italic": true,
+      "scale": 1,
+      "color": "#fff"
+    },
+    "size": 0.066,
+    "y": 0.7,
+    "wordsPerLine": 3,
+    "maxLines": 1,
+    "align": "center",
+    "lineHeight": 1,
+    "gap": 0.18,
+    "tracking": -0.035,
+    "color": "#fff",
+    "shadow": "0 0.03em 0.18em rgba(0,0,0,.55)",
+    "animIn": "blur",
+    "animDur": 0.22,
+    "ease": "out",
+    "karaoke": "none",
+    "hold": 0.5
+  },
+  "script": "For me, my *faith* isn't just something I think about on weekends. It really *guides* how I approach *every single* challenging moment"
+}

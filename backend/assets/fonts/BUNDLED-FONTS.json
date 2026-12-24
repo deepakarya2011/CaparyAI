@@ -1,0 +1,2072 @@
+{
+  "Alfa Slab One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Alfa-Slab-One-400.woff2"
+    }
+  ],
+  "Anton": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Anton-400.woff2"
+    }
+  ],
+  "Antonio": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Antonio-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Antonio-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Antonio-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Antonio-700.woff2"
+    }
+  ],
+  "Archivo Black": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Archivo-Black-400.woff2"
+    }
+  ],
+  "Audiowide": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Audiowide-400.woff2"
+    }
+  ],
+  "Baloo 2": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Baloo-2-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Baloo-2-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Baloo-2-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Baloo-2-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Baloo-2-800.woff2"
+    }
+  ],
+  "Bangers": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bangers-400.woff2"
+    }
+  ],
+  "Barlow Condensed": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Barlow-Condensed-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Barlow-Condensed-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Barlow-Condensed-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Barlow-Condensed-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Barlow-Condensed-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Barlow-Condensed-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Barlow-Condensed-800.woff2"
+    }
+  ],
+  "Bebas Neue": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bebas-Neue-400.woff2"
+    }
+  ],
+  "Big Shoulders Display": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Big-Shoulders-Display-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Big-Shoulders-Display-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Big-Shoulders-Display-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Big-Shoulders-Display-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Big-Shoulders-Display-800.woff2"
+    }
+  ],
+  "Black Ops One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Black-Ops-One-400.woff2"
+    }
+  ],
+  "Bodoni Moda": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bodoni-Moda-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Bodoni-Moda-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Bodoni-Moda-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Bodoni-Moda-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Bodoni-Moda-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Bodoni-Moda-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Bodoni-Moda-800.woff2"
+    }
+  ],
+  "Bowlby One SC": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bowlby-One-SC-400.woff2"
+    }
+  ],
+  "Bricolage Grotesque": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bricolage-Grotesque-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Bricolage-Grotesque-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Bricolage-Grotesque-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Bricolage-Grotesque-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Bricolage-Grotesque-800.woff2"
+    }
+  ],
+  "Bungee": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bungee-400.woff2"
+    }
+  ],
+  "Bungee Shade": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Bungee-Shade-400.woff2"
+    }
+  ],
+  "Caveat": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Caveat-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Caveat-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Caveat-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Caveat-700.woff2"
+    }
+  ],
+  "Chakra Petch": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Chakra-Petch-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Chakra-Petch-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Chakra-Petch-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Chakra-Petch-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Chakra-Petch-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Chakra-Petch-700-italic.woff2"
+    }
+  ],
+  "Cinzel": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Cinzel-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Cinzel-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Cinzel-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Cinzel-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Cinzel-800.woff2"
+    }
+  ],
+  "Comfortaa": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Comfortaa-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Comfortaa-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Comfortaa-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Comfortaa-700.woff2"
+    }
+  ],
+  "Cormorant Garamond": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Cormorant-Garamond-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Cormorant-Garamond-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Cormorant-Garamond-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Cormorant-Garamond-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Cormorant-Garamond-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Cormorant-Garamond-700-italic.woff2"
+    }
+  ],
+  "Courier Prime": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Courier-Prime-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Courier-Prime-400-italic.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Courier-Prime-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Courier-Prime-700-italic.woff2"
+    }
+  ],
+  "DM Sans": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "DM-Sans-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "DM-Sans-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "DM-Sans-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "DM-Sans-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "DM-Sans-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "DM-Sans-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "DM-Sans-800.woff2"
+    }
+  ],
+  "DM Serif Display": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "DM-Serif-Display-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "DM-Serif-Display-400-italic.woff2"
+    }
+  ],
+  "Dancing Script": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Dancing-Script-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Dancing-Script-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Dancing-Script-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Dancing-Script-700.woff2"
+    }
+  ],
+  "Dela Gothic One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Dela-Gothic-One-400.woff2"
+    }
+  ],
+  "EB Garamond": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "EB-Garamond-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "EB-Garamond-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "EB-Garamond-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "EB-Garamond-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "EB-Garamond-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "EB-Garamond-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "EB-Garamond-800.woff2"
+    }
+  ],
+  "Figtree": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Figtree-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Figtree-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Figtree-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Figtree-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Figtree-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Figtree-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Figtree-800.woff2"
+    }
+  ],
+  "Fira Code": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Fira-Code-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Fira-Code-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Fira-Code-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Fira-Code-700.woff2"
+    }
+  ],
+  "Fjalla One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Fjalla-One-400.woff2"
+    }
+  ],
+  "Fraunces": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Fraunces-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Fraunces-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Fraunces-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Fraunces-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Fraunces-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Fraunces-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Fraunces-800.woff2"
+    }
+  ],
+  "Fredoka": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Fredoka-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Fredoka-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Fredoka-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Fredoka-700.woff2"
+    }
+  ],
+  "Gabarito": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Gabarito-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Gabarito-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Gabarito-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Gabarito-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Gabarito-800.woff2"
+    }
+  ],
+  "Gaegu": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Gaegu-400.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Gaegu-700.woff2"
+    }
+  ],
+  "Geist": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Geist-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Geist-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Geist-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Geist-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Geist-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Geist-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Geist-800.woff2"
+    }
+  ],
+  "IBM Plex Mono": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "IBM-Plex-Mono-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "IBM-Plex-Mono-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "IBM-Plex-Mono-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "IBM-Plex-Mono-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "IBM-Plex-Mono-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "IBM-Plex-Mono-700-italic.woff2"
+    }
+  ],
+  "IM Fell English": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "IM-Fell-English-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "IM-Fell-English-400-italic.woff2"
+    }
+  ],
+  "Indie Flower": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Indie-Flower-400.woff2"
+    }
+  ],
+  "Instrument Serif": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Instrument-Serif-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Instrument-Serif-400-italic.woff2"
+    }
+  ],
+  "Inter": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Inter-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Inter-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Inter-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Inter-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Inter-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Inter-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Inter-800.woff2"
+    }
+  ],
+  "Inter Tight": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Inter-Tight-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Inter-Tight-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Inter-Tight-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Inter-Tight-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Inter-Tight-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Inter-Tight-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Inter-Tight-800.woff2"
+    }
+  ],
+  "JetBrains Mono": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "JetBrains-Mono-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "JetBrains-Mono-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "JetBrains-Mono-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "JetBrains-Mono-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "JetBrains-Mono-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "JetBrains-Mono-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "JetBrains-Mono-800.woff2"
+    }
+  ],
+  "Jost": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Jost-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Jost-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Jost-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Jost-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Jost-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Jost-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Jost-800.woff2"
+    }
+  ],
+  "Kalam": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Kalam-400.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Kalam-700.woff2"
+    }
+  ],
+  "Kaushan Script": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Kaushan-Script-400.woff2"
+    }
+  ],
+  "Lexend": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Lexend-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Lexend-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Lexend-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Lexend-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Lexend-800.woff2"
+    }
+  ],
+  "Libre Baskerville": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Libre-Baskerville-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Libre-Baskerville-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Libre-Baskerville-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Libre-Baskerville-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Libre-Baskerville-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Libre-Baskerville-700-italic.woff2"
+    }
+  ],
+  "Lobster": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Lobster-400.woff2"
+    }
+  ],
+  "Lora": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Lora-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Lora-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Lora-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Lora-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Lora-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Lora-700-italic.woff2"
+    }
+  ],
+  "Manrope": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Manrope-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Manrope-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Manrope-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Manrope-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Manrope-800.woff2"
+    }
+  ],
+  "Merriweather": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Merriweather-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Merriweather-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Merriweather-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Merriweather-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Merriweather-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Merriweather-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Merriweather-800.woff2"
+    }
+  ],
+  "Monoton": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Monoton-400.woff2"
+    }
+  ],
+  "Montserrat": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Montserrat-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Montserrat-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Montserrat-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Montserrat-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Montserrat-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Montserrat-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Montserrat-800.woff2"
+    }
+  ],
+  "Newsreader": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Newsreader-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Newsreader-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Newsreader-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Newsreader-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Newsreader-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Newsreader-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Newsreader-800.woff2"
+    }
+  ],
+  "Noto Sans Devanagari": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Noto-Sans-Devanagari-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Noto-Sans-Devanagari-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Noto-Sans-Devanagari-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Noto-Sans-Devanagari-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Noto-Sans-Devanagari-800.woff2"
+    }
+  ],
+  "Nunito": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Nunito-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Nunito-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Nunito-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Nunito-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Nunito-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Nunito-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Nunito-800.woff2"
+    }
+  ],
+  "Onest": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Onest-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Onest-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Onest-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Onest-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Onest-800.woff2"
+    }
+  ],
+  "Orbitron": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Orbitron-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Orbitron-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Orbitron-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Orbitron-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Orbitron-800.woff2"
+    }
+  ],
+  "Oswald": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Oswald-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Oswald-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Oswald-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Oswald-700.woff2"
+    }
+  ],
+  "Outfit": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Outfit-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Outfit-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Outfit-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Outfit-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Outfit-800.woff2"
+    }
+  ],
+  "Pacifico": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Pacifico-400.woff2"
+    }
+  ],
+  "Passion One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Passion-One-400.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Passion-One-700.woff2"
+    }
+  ],
+  "Pathway Gothic One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Pathway-Gothic-One-400.woff2"
+    }
+  ],
+  "Patrick Hand": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Patrick-Hand-400.woff2"
+    }
+  ],
+  "Permanent Marker": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Permanent-Marker-400.woff2"
+    }
+  ],
+  "Playfair Display": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Playfair-Display-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Playfair-Display-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Playfair-Display-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Playfair-Display-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Playfair-Display-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Playfair-Display-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Playfair-Display-800.woff2"
+    }
+  ],
+  "Plus Jakarta Sans": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Plus-Jakarta-Sans-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Plus-Jakarta-Sans-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Plus-Jakarta-Sans-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Plus-Jakarta-Sans-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Plus-Jakarta-Sans-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Plus-Jakarta-Sans-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Plus-Jakarta-Sans-800.woff2"
+    }
+  ],
+  "Poppins": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Poppins-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Poppins-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Poppins-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Poppins-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Poppins-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Poppins-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Poppins-800.woff2"
+    }
+  ],
+  "Prata": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Prata-400.woff2"
+    }
+  ],
+  "Press Start 2P": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Press-Start-2P-400.woff2"
+    }
+  ],
+  "Quicksand": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Quicksand-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Quicksand-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Quicksand-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Quicksand-700.woff2"
+    }
+  ],
+  "Rajdhani": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Rajdhani-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Rajdhani-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Rajdhani-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Rajdhani-700.woff2"
+    }
+  ],
+  "Raleway": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Raleway-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Raleway-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Raleway-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Raleway-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Raleway-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Raleway-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Raleway-800.woff2"
+    }
+  ],
+  "Reenie Beanie": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Reenie-Beanie-400.woff2"
+    }
+  ],
+  "Righteous": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Righteous-400.woff2"
+    }
+  ],
+  "Roboto": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Roboto-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Roboto-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Roboto-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Roboto-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Roboto-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Roboto-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Roboto-800.woff2"
+    }
+  ],
+  "Rock Salt": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Rock-Salt-400.woff2"
+    }
+  ],
+  "Rubik": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Rubik-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Rubik-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Rubik-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Rubik-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Rubik-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Rubik-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Rubik-800.woff2"
+    }
+  ],
+  "Rubik Mono One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Rubik-Mono-One-400.woff2"
+    }
+  ],
+  "Sacramento": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Sacramento-400.woff2"
+    }
+  ],
+  "Saira Condensed": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Saira-Condensed-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Saira-Condensed-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Saira-Condensed-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Saira-Condensed-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Saira-Condensed-800.woff2"
+    }
+  ],
+  "Satisfy": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Satisfy-400.woff2"
+    }
+  ],
+  "Shadows Into Light": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Shadows-Into-Light-400.woff2"
+    }
+  ],
+  "Share Tech Mono": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Share-Tech-Mono-400.woff2"
+    }
+  ],
+  "Six Caps": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Six-Caps-400.woff2"
+    }
+  ],
+  "Sniglet": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Sniglet-400.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Sniglet-800.woff2"
+    }
+  ],
+  "Sora": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Sora-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Sora-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Sora-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Sora-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Sora-800.woff2"
+    }
+  ],
+  "Source Code Pro": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Source-Code-Pro-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Source-Code-Pro-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Source-Code-Pro-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Source-Code-Pro-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Source-Code-Pro-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Source-Code-Pro-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Source-Code-Pro-800.woff2"
+    }
+  ],
+  "Space Grotesk": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Space-Grotesk-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Space-Grotesk-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Space-Grotesk-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Space-Grotesk-700.woff2"
+    }
+  ],
+  "Space Mono": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Space-Mono-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Space-Mono-400-italic.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Space-Mono-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Space-Mono-700-italic.woff2"
+    }
+  ],
+  "Syne": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Syne-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Syne-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Syne-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Syne-700.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Syne-800.woff2"
+    }
+  ],
+  "Teko": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Teko-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Teko-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Teko-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Teko-700.woff2"
+    }
+  ],
+  "Titan One": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Titan-One-400.woff2"
+    }
+  ],
+  "Ultra": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Ultra-400.woff2"
+    }
+  ],
+  "Urbanist": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Urbanist-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Urbanist-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Urbanist-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Urbanist-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Urbanist-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Urbanist-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Urbanist-800.woff2"
+    }
+  ],
+  "VT323": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "VT323-400.woff2"
+    }
+  ],
+  "Varela Round": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Varela-Round-400.woff2"
+    }
+  ],
+  "Work Sans": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Work-Sans-400.woff2"
+    },
+    {
+      "weight": 400,
+      "style": "italic",
+      "file": "Work-Sans-400-italic.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Work-Sans-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Work-Sans-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Work-Sans-700.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "italic",
+      "file": "Work-Sans-700-italic.woff2"
+    },
+    {
+      "weight": 800,
+      "style": "normal",
+      "file": "Work-Sans-800.woff2"
+    }
+  ],
+  "Yanone Kaffeesatz": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Yanone-Kaffeesatz-400.woff2"
+    },
+    {
+      "weight": 500,
+      "style": "normal",
+      "file": "Yanone-Kaffeesatz-500.woff2"
+    },
+    {
+      "weight": 600,
+      "style": "normal",
+      "file": "Yanone-Kaffeesatz-600.woff2"
+    },
+    {
+      "weight": 700,
+      "style": "normal",
+      "file": "Yanone-Kaffeesatz-700.woff2"
+    }
+  ],
+  "Yellowtail": [
+    {
+      "weight": 400,
+      "style": "normal",
+      "file": "Yellowtail-400.woff2"
+    }
+  ]
+}

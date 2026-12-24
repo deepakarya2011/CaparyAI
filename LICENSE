@@ -1,0 +1,173 @@
+CAPARYAI PERSONAL USE LICENSE
+Version 1.0 (Source-Available, Restricted Personal Use)
+
+Copyright (c) 2026 Deepak Arya. All rights reserved.
+
+> LEGAL REVIEW NOTICE: This custom license is provided as a draft template for
+> personal-use source-available distribution. It has NOT been reviewed by an
+> attorney and MUST be reviewed by qualified legal counsel before public
+> publication. This license is NOT an OSI-approved Open Source license.
+
+-------------------------------------------------------------------------------
+1. DEFINITIONS
+-------------------------------------------------------------------------------
+
+"Software" means the CaparyAI source code, documentation, configuration
+files, scripts, caption template definitions, stylesheets, and associated
+materials provided by the Copyright Owner in this repository, excluding any
+third-party libraries, models, fonts, or system binaries governed by their own
+licenses (see NOTICE).
+
+"Copyright Owner" means Deepak Arya.
+
+"You" or "Your" means the individual natural person accessing, downloading,
+installing, modifying, or using the Software.
+
+"Personal Use" means non-commercial, private use, study, experimentation,
+evaluation, and local video captioning by an individual on hardware owned or
+personally controlled by that individual, solely for non-commercial purposes
+or personal learning.
+
+"Modification" means any change, addition, adaptation, translation, fork,
+patch, or derivative work based on the Software.
+
+"Redistribution" means publishing, sharing, uploading, mirroring, transmitting,
+distributing, sublicensing, or otherwise making available copies of the
+Software or any Modification (in source or compiled/bundled form) to any third
+party or to the public, whether on GitHub, GitLab, Bitbucket, package
+registries, websites, cloud storage, or any other platform.
+
+"Hosting" means deploying, operating, or making the Software or any
+Modification accessible to third parties over a network (including as a public
+website, web application, API endpoint, desktop bundle, or Software-as-a-
+Service (SaaS) offering).
+
+"Commercial Use" means any use intended for or directed toward commercial
+advantage, monetary compensation, client delivery as a paid software product,
+subscription service, ad-supported hosted service, or integration into a
+competing commercial product.
+
+-------------------------------------------------------------------------------
+2. PERMITTED ACTIVITIES (GRANT OF LIMITED LICENSE)
+-------------------------------------------------------------------------------
+
+Subject to Your strict compliance with all terms of this License, the
+Copyright Owner grants You a limited, personal, non-exclusive,
+non-transferable, non-sublicensable, revocable license to:
+
+  (a) View and inspect the Software source code publicly in this repository.
+  (b) Download or clone the Software strictly for Your own Personal Use.
+  (c) Install and run the Software locally on computers You own or personally
+      control.
+  (d) Create private, local Modifications to the Software solely for Your own
+      Personal Use and personal learning.
+  (e) Experiment with the Software locally for educational and research
+      purposes.
+
+Private local Modifications are explicitly permitted, provided that they remain
+private and are NOT redistributed, uploaded publicly, or hosted for others.
+
+-------------------------------------------------------------------------------
+3. ACTIVITIES REQUIRING PRIOR WRITTEN PERMISSION
+-------------------------------------------------------------------------------
+
+You may NOT do any of the following without prior express written permission
+signed by the Copyright Owner:
+
+  (a) Re-upload, mirror, or republish the original Software to another GitHub
+      account or any other code-hosting platform (including GitLab, Bitbucket,
+      SourceForge, or personal servers).
+  (b) Publish a public fork, clone, or Modified version of the Software as
+      Your own project or under a different name.
+  (c) Redistribute the original Software or any Modification (in source,
+      binary, container, or bundled form).
+  (d) Sell, rent, lease, license, sublicense, or offer the Software or any
+      Modification as a paid product or paid add-on.
+  (e) Use the Software or any Modification as the basis for, or component of,
+      a competing commercial product or service.
+  (f) Host the Software or any Modification as a public website, public API,
+      cloud service, or SaaS offering.
+  (g) Offer CaparyAI as an online video-captioning or video-editing service
+      to third parties.
+  (h) Use the "CaparyAI" name, "CaparyAI" name, logo, branding, or visual
+      identity to imply official ownership, affiliation, sponsorship, or
+      endorsement (see TRADEMARKS.md).
+  (i) Remove, alter, obscure, or suppress any copyright, license, attribution,
+      trademark, or third-party notice contained in the Software.
+
+-------------------------------------------------------------------------------
+4. OWNERSHIP AND NO IMPLIED RIGHTS
+-------------------------------------------------------------------------------
+
+  (a) All right, title, and interest in and to the Software (including all
+      copyrights and other intellectual property rights) remain exclusively
+      with the Copyright Owner, except for third-party components noted in
+      NOTICE.
+  (b) Making private local Modifications does NOT transfer ownership of the
+      underlying Software or grant You any rights beyond Section 2.
+  (c) No trademark rights, patent licenses, public Redistribution rights,
+      Hosting rights, Commercial Use rights, or sublicensing rights are
+      granted by implication, estoppel, or otherwise.
+
+-------------------------------------------------------------------------------
+5. PERMISSION REQUESTS
+-------------------------------------------------------------------------------
+
+To request written permission for commercial licensing, redistribution,
+public forks, Hosting, or collaboration, please contact the Copyright Owner:
+
+  Contact: [YOUR_CONTACT_EMAIL]
+
+Any permission is valid ONLY if explicitly granted in writing by the Copyright
+Owner. Lack of response does NOT constitute permission.
+
+-------------------------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS
+-------------------------------------------------------------------------------
+
+The Software depends on and interacts with third-party open-source packages,
+system binaries (such as FFmpeg and FFprobe), machine-learning models (such as
+Faster-Whisper / Whisper weights), and fonts. Those third-party components
+remain the property of their respective owners and are governed solely by
+their own license terms. See NOTICE for attribution details.
+
+-------------------------------------------------------------------------------
+7. TERMINATION
+-------------------------------------------------------------------------------
+
+Your rights under this License terminate automatically and without prior notice
+if You commit a material breach of any term of this License, subject to
+applicable law. Upon termination, You must immediately cease all use, Hosting,
+and Redistribution of the Software and destroy all copies in Your possession
+or control. Sections 3, 4, 6, 8, 9, and 10 survive termination.
+
+-------------------------------------------------------------------------------
+8. DISCLAIMER OF WARRANTIES
+-------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR
+STATUTORY, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AND
+NON-INFRINGEMENT.
+
+-------------------------------------------------------------------------------
+9. LIMITATION OF LIABILITY
+-------------------------------------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+COPYRIGHT OWNER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS,
+DATA, MEDIA FILES, BUSINESS, OR GOODWILL, ARISING OUT OF OR RELATED TO YOUR
+USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+-------------------------------------------------------------------------------
+10. GOVERNING LAW AND JURISDICTION
+-------------------------------------------------------------------------------
+
+This License shall be governed by and construed in accordance with the laws of
+[APPLICABLE_LAW_AND_JURISDICTION], without regard to its conflict-of-laws
+principles. Any dispute arising out of or relating to this License shall be
+subject to the exclusive jurisdiction of the courts located in
+[APPLICABLE_LAW_AND_JURISDICTION], to the extent permitted by applicable law.

@@ -1,0 +1,33 @@
+{
+  "id": "mixed-size-sans-big-keyword",
+  "kind": "captions",
+  "name": "Small sans phrases, oversized keywords",
+  "preset": {
+    "font": {
+      "family": "Inter Tight",
+      "weight": 500,
+      "italic": false
+    },
+    "emphasisFont": {
+      "family": "Inter Tight",
+      "weight": 700,
+      "italic": false,
+      "scale": 1.8
+    },
+    "size": 0.03,
+    "y": 0.7,
+    "wordsPerLine": 3,
+    "maxLines": 1,
+    "lineHeight": 1,
+    "align": "center",
+    "case": "none",
+    "gap": 0.2,
+    "animIn": "blur",
+    "animDur": 0.22,
+    "animScope": "word",
+    "karaoke": "none",
+    "color": "#ffffff",
+    "shadow": "0 0.04em 0.25em rgba(0,0,0,.4)"
+  },
+  "script": "my *morning* routines for a refined *lifestyle* are about *intentions* and *positivity* every day"
+}

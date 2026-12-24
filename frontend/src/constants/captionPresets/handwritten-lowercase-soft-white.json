@@ -1,0 +1,34 @@
+{
+  "id": "handwritten-lowercase-soft-white",
+  "kind": "captions",
+  "name": "Handwritten lowercase, soft white",
+  "preset": {
+    "font": {
+      "family": "Gaegu",
+      "weight": 700,
+      "italic": false
+    },
+    "emphasisFont": {
+      "family": "Gaegu",
+      "weight": 700,
+      "italic": false,
+      "scale": 1.12
+    },
+    "size": 0.042,
+    "y": 0.66,
+    "align": "center",
+    "wordsPerLine": 3,
+    "maxLines": 2,
+    "lineHeight": 1,
+    "gap": 0.25,
+    "animIn": "rise",
+    "animDur": 0.22,
+    "ease": "out",
+    "karaoke": "none",
+    "color": "#ffffff",
+    "case": "lower",
+    "shadow": "0 0.04em 0.14em rgba(0,0,0,.6)",
+    "hold": 0.4
+  },
+  "script": "one *key* insight i can share is to really *focus* on your why"
+}

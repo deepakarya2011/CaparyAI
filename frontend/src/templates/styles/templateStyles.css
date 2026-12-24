@@ -1,0 +1,151 @@
+.cap-tpl-root {
+  display: block;
+  width: 100%;
+  line-height: 1.18;
+  word-break: break-word;
+  position: relative;
+}
+
+.cap-tpl-root.cap-comp-stacked {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12em;
+}
+
+.cap-tpl-root.cap-comp-compact {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.28em;
+}
+
+.cap-text-layer {
+  display: block;
+  width: 100%;
+  line-height: 1.15;
+}
+
+.caption-anim-wrap {
+  will-change: transform, opacity;
+  transform-origin: center center;
+}
+
+.cap-tpl-root.cap-comp-stacked.cap-align-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.cap-tpl-root.cap-comp-stacked.cap-align-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.cap-tpl-root.cap-comp-stacked .cap-word + .cap-word {
+  margin-left: 0;
+}
+
+.cap-word {
+  display: inline-block;
+  transition: color 0.08s ease, transform 0.12s ease, opacity 0.12s ease;
+}
+
+.cap-word + .cap-word {
+  margin-left: 0.26em;
+}
+
+.cap-word-active {
+  transform: scale(var(--cap-active-scale, 1));
+}
+
+.cap-word-hidden {
+  opacity: 0.14;
+}
+
+.cap-char {
+  display: inline-block;
+}
+
+.cap-fx-glass {
+  backdrop-filter: blur(var(--cap-design-px-8));
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cap-fx-neon {
+  filter: drop-shadow(0 0 var(--cap-design-px-8) var(--cap-glow-color, rgba(34, 211, 238, 0.75)));
+}
+
+.cap-fx-rgb {
+  text-shadow: -0.06em 0 #ff2e93, 0.06em 0 #00e5ff, 0 0 0.3em rgba(255, 255, 255, 0.45);
+}
+
+.cap-fx-cyber {
+  filter: drop-shadow(0 0 0.3em #22d3ee) drop-shadow(0 0 0.08em #f43f5e);
+}
+
+.cap-fx-glitch {
+  text-shadow: -0.06em 0 #f43f5e, 0.06em 0 #22d3ee;
+}
+
+.cap-fx-brutal {
+  box-shadow: var(--cap-design-px-4) var(--cap-design-px-4) 0 #000000;
+}
+
+.cap-fx-gradient {
+  background-image: linear-gradient(90deg, #22d3ee, #f472b6, #facc15);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Creator & Editorial multi-layer treatments use authored 1080-design-height pixels. */
+.cap-layer-rec {
+  position: relative;
+  padding: var(--cap-design-px-6) var(--cap-design-px-14);
+  border: var(--cap-design-px-1_5) solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--cap-design-px-6);
+}
+
+.cap-rec-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--cap-design-px-5);
+  font-size: var(--cap-design-px-9);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #f8fafc;
+  margin-right: var(--cap-design-px-8);
+  vertical-align: middle;
+}
+
+.cap-rec-dot {
+  width: var(--cap-design-px-7);
+  height: var(--cap-design-px-7);
+  border-radius: 999px;
+  background: #ef4444;
+  box-shadow: 0 0 var(--cap-design-px-6) #ef4444;
+}
+
+.cap-layer-bubble {
+  background: rgba(255, 255, 255, 0.94);
+  color: #0f172a;
+  padding: var(--cap-design-px-6) var(--cap-design-px-14);
+  border-radius: var(--cap-design-px-18) var(--cap-design-px-18) var(--cap-design-px-18) var(--cap-design-px-4);
+  box-shadow: 0 var(--cap-design-px-6) var(--cap-design-px-20) rgba(0, 0, 0, 0.32);
+}
+
+.cap-layer-focus {
+  position: relative;
+  padding: var(--cap-design-px-4) var(--cap-design-px-12);
+  border: var(--cap-design-px-2) dashed rgba(163, 230, 53, 0.85);
+  border-radius: 999px;
+}
+
+.cap-layer-collage {
+  position: relative;
+  padding: var(--cap-design-px-8) var(--cap-design-px-16);
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(30, 41, 59, 0.72));
+  border-left: var(--cap-design-px-4) solid #ef4444;
+  box-shadow: var(--cap-design-px-6) var(--cap-design-px-6) 0 rgba(239, 68, 68, 0.35);
+}

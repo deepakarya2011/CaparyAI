@@ -1,0 +1,34 @@
+{
+  "id": "caps-small-white-red-big-hit",
+  "kind": "captions",
+  "name": "Small white caps, big red hit words",
+  "preset": {
+    "font": {
+      "family": "Inter",
+      "weight": 800,
+      "italic": false
+    },
+    "emphasisFont": {
+      "family": "Inter",
+      "weight": 800,
+      "italic": false,
+      "color": "#FF1414",
+      "scale": 1.5
+    },
+    "size": 0.028,
+    "y": 0.67,
+    "wordsPerLine": 3,
+    "maxLines": 1,
+    "case": "upper",
+    "color": "#ffffff",
+    "shadow": "0 0.05em 0.16em rgba(0,0,0,.75)",
+    "tracking": 0.01,
+    "animIn": "scale",
+    "animDur": 0.1,
+    "ease": "out",
+    "karaoke": "none",
+    "gap": 0.25,
+    "hold": 0.3
+  },
+  "script": "The thing I've *learned* is that *consistency* really is the *key*"
+}

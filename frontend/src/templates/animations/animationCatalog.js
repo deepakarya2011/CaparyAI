@@ -1,0 +1,31 @@
+export const ANIMATION_OPTIONS = [
+  { id: 'none', label: 'None' },
+  { id: 'word-reveal', label: 'Sequential Word Reveal' },
+  { id: 'phrase-reveal', label: 'Sequential Phrase Reveal' },
+  { id: 'word-scale', label: 'Word-by-Word Scale' },
+  { id: 'letter-reveal', label: 'Letter-by-Letter Reveal' },
+  { id: 'typewriter', label: 'Typewriter' },
+  { id: 'pop', label: 'Pop Snap' },
+  { id: 'bounce', label: 'Bounce' },
+  { id: 'blur', label: 'Blur In' },
+  { id: 'fade', label: 'Fade Up' },
+  { id: 'rise', label: 'Rise' },
+  { id: 'slide-left', label: 'Slide Left' },
+  { id: 'slide-right', label: 'Slide Right' },
+  { id: 'slide-up', label: 'Slide Up' },
+  { id: 'slide-down', label: 'Slide Down' },
+  { id: 'rotate', label: 'Rotate In' },
+  { id: 'elastic', label: 'Elastic Bounce' },
+  { id: 'mask-reveal', label: 'Mask Reveal' },
+  { id: 'stagger', label: 'Staggered Entrance' },
+  { id: 'karaoke', label: 'Karaoke Highlight' },
+  { id: 'glow', label: 'Glow Pulse' },
+  { id: 'glitch', label: 'Chromatic Glitch' },
+];
+
+export const EXIT_ANIMATION_OPTIONS = [
+  { id: 'none', label: 'None' },
+  { id: 'fade-out', label: 'Fade Out' },
+  { id: 'blur-out', label: 'Blur Out' },
+  { id: 'scale-out', label: 'Scale Out' },
+];

@@ -1,0 +1,114 @@
+@keyframes cap-orig-fade {
+  from { opacity: 0; translate: 0 0.15em; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes cap-orig-pop {
+  0% { opacity: 0; scale: 0.84; }
+  65% { opacity: 1; scale: 1.06; }
+  100% { opacity: 1; scale: 1; }
+}
+
+@keyframes cap-orig-bounce {
+  0% { opacity: 0; transform: translateY(0.5em) scale(0.9); }
+  55% { opacity: 1; transform: translateY(-0.19em) scale(1.05); }
+  80% { transform: translateY(0.06em) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes cap-orig-elastic {
+  0% { opacity: 0; transform: scale(0.6); }
+  45% { opacity: 1; transform: scale(1.14); }
+  70% { transform: scale(0.94); }
+  85% { transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes cap-orig-slide {
+  from { opacity: 0; translate: -0.38em 0; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes cap-orig-slide-left {
+  from { opacity: 0; transform: translateX(0.75em); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes cap-orig-slide-right {
+  from { opacity: 0; transform: translateX(-0.75em); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes cap-orig-slide-up {
+  from { opacity: 0; transform: translateY(0.63em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cap-orig-slide-down {
+  from { opacity: 0; transform: translateY(-0.63em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cap-orig-rotate {
+  0% { opacity: 0; transform: rotate(-7deg) scale(0.92); }
+  100% { opacity: 1; transform: rotate(0deg) scale(1); }
+}
+
+@keyframes cap-orig-mask-reveal {
+  0% { opacity: 0.2; clip-path: inset(0 100% 0 0); }
+  100% { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+
+@keyframes cap-orig-glow {
+  0% { opacity: 0; filter: blur(6px); }
+  100% { opacity: 1; filter: blur(0); }
+}
+
+@keyframes cap-orig-glitch {
+  0% { opacity: 0; transform: skewX(-6deg); }
+  50% { opacity: 1; transform: skewX(3deg); }
+  100% { opacity: 1; transform: skewX(0deg); }
+}
+
+@keyframes cap-orig-blur {
+  0% { opacity: 0; filter: blur(6px); }
+  100% { opacity: 1; filter: blur(0); }
+}
+
+@keyframes cap-orig-scale {
+  0% { opacity: 0; transform: scale(0.84); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes cap-orig-rise {
+  0% { opacity: 0; transform: translateY(0.35em); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cap-orig-typewriter {
+  0% { opacity: 0; transform: scaleX(0.7); }
+  100% { opacity: 1; transform: scaleX(1); }
+}
+
+.cap-anim-fade { animation: cap-orig-fade var(--cap-anim-dur, 0.2s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-pop { animation: cap-orig-pop var(--cap-anim-dur, 0.22s) cubic-bezier(0.22, 1, 0.36, 1) var(--cap-anim-delay, 0s) both; }
+.cap-anim-bounce { animation: cap-orig-bounce var(--cap-anim-dur, 0.36s) cubic-bezier(0.22, 1, 0.36, 1) var(--cap-anim-delay, 0s) both; }
+.cap-anim-elastic { animation: cap-orig-elastic var(--cap-anim-dur, 0.42s) cubic-bezier(0.22, 1, 0.36, 1) var(--cap-anim-delay, 0s) both; }
+.cap-anim-slide { animation: cap-orig-slide var(--cap-anim-dur, 0.22s) ease-out var(--cap-anim-delay, 0s) both; }
+.cap-anim-slide-left { animation: cap-orig-slide-left var(--cap-anim-dur, 0.24s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-slide-right { animation: cap-orig-slide-right var(--cap-anim-dur, 0.24s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-slide-up { animation: cap-orig-slide-up var(--cap-anim-dur, 0.24s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-slide-down { animation: cap-orig-slide-down var(--cap-anim-dur, 0.24s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-rotate { animation: cap-orig-rotate var(--cap-anim-dur, 0.26s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-mask-reveal { animation: cap-orig-mask-reveal var(--cap-anim-dur, 0.32s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-glow { animation: cap-orig-glow var(--cap-anim-dur, 0.24s) ease-out var(--cap-anim-delay, 0s) both; }
+.cap-anim-glitch { animation: cap-orig-glitch var(--cap-anim-dur, 0.16s) steps(2) var(--cap-anim-delay, 0s) both; }
+.cap-anim-blur { animation: cap-orig-blur var(--cap-anim-dur, 0.22s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-scale,
+.cap-anim-word-scale { animation: cap-orig-scale var(--cap-anim-dur, 0.16s) var(--cap-anim-ease, cubic-bezier(0.22, 1, 0.36, 1)) var(--cap-anim-delay, 0s) both; }
+.cap-anim-rise { animation: cap-orig-rise var(--cap-anim-dur, 0.22s) var(--cap-anim-ease, cubic-bezier(0.22, 1, 0.36, 1)) var(--cap-anim-delay, 0s) both; }
+.cap-anim-word-reveal,
+.cap-anim-phrase-reveal,
+.cap-anim-stagger { animation: cap-orig-rise var(--cap-anim-dur, 0.2s) var(--cap-anim-ease, ease-out) var(--cap-anim-delay, 0s) both; }
+.cap-anim-letter-reveal { animation: cap-orig-fade var(--cap-anim-dur, 0.14s) ease-out var(--cap-anim-delay, 0s) both; }
+.cap-anim-typewriter { animation: cap-orig-typewriter var(--cap-anim-dur, 0.12s) steps(4) var(--cap-anim-delay, 0s) both; transform-origin: left center; }
