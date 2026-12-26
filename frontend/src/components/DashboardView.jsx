@@ -70,9 +70,11 @@ function hasExt(name, exts) {
   return exts.some((ext) => low.endsWith(ext));
 }
 
-function ProjectCard({ project, onOpen, onRename, onDuplicate, onDelete }) {
+function ProjectCard({ project, openingProjectId, onOpen, onRename, onDuplicate, onDelete }) {
   const resLabel = project.width && project.height ? `${project.width}×${project.height}` : '—';
   const fpsLabel = project.fps ? `${Math.round(project.fps)} fps` : '';
+  const isOpeningThis = openingProjectId === project.id;
+  const isBusyOpening = Boolean(openingProjectId);
   const statusClass = project.status === 'Exported'
     ? 'status-exported'
     : project.status === 'Editing'
@@ -81,7 +83,7 @@ function ProjectCard({ project, onOpen, onRename, onDuplicate, onDelete }) {
 
   return (
     <article className="proj-card" data-project-id={project.id}>
-      <div className="proj-thumb-wrap" onClick={() => onOpen(project.id)}>
+      <div className="proj-thumb-wrap" onClick={() => { if (!isBusyOpening) onOpen(project.id); }}>
         {project.has_thumbnail && project.thumbnail_url ? (
           <img
             src={project.thumbnail_url}
@@ -111,21 +113,32 @@ function ProjectCard({ project, onOpen, onRename, onDuplicate, onDelete }) {
           <span>{formatDate(project.updated_at)}</span>
         </div>
         <div className="proj-actions">
-          <button type="button" className="btn btn-primary btn-sm" onClick={() => onOpen(project.id)}>
+          <button
+            type="button"
+            className="btn btn-primary btn-sm"
+            disabled={isBusyOpening}
+            onClick={(e) => { e.stopPropagation(); onOpen(project.id); }}
+          >
             <Play size={12} />
-            Open
+            {isOpeningThis ? 'Opening...' : 'Open'}
           </button>
-          <button type="button" className="btn btn-sm" onClick={() => onOpen(project.id)} title="Edit Project">
+          <button
+            type="button"
+            className="btn btn-sm"
+            disabled={isBusyOpening}
+            onClick={(e) => { e.stopPropagation(); onOpen(project.id); }}
+            title="Edit Project"
+          >
             <Edit3 size={12} />
-            Edit
+            {isOpeningThis ? 'Opening...' : 'Edit'}
           </button>
-          <button type="button" className="btn btn-sm" onClick={() => onRename(project)} title="Rename Project">
+          <button type="button" className="btn btn-sm" disabled={isBusyOpening} onClick={(e) => { e.stopPropagation(); onRename(project); }} title="Rename Project">
             Rename
           </button>
-          <button type="button" className="btn btn-sm" onClick={() => onDuplicate(project.id)} title="Duplicate Project" aria-label={`Duplicate ${project.name}`}>
+          <button type="button" className="btn btn-sm" disabled={isBusyOpening} onClick={(e) => { e.stopPropagation(); onDuplicate(project.id); }} title="Duplicate Project" aria-label={`Duplicate ${project.name}`}>
             <Copy size={12} />
           </button>
-          <button type="button" className="btn btn-sm btn-danger-ghost" onClick={() => onDelete(project)} title="Delete Project" aria-label={`Delete ${project.name}`}>
+          <button type="button" className="btn btn-sm btn-danger-ghost" disabled={isBusyOpening} onClick={(e) => { e.stopPropagation(); onDelete(project); }} title="Delete Project" aria-label={`Delete ${project.name}`}>
             <Trash2 size={12} />
           </button>
         </div>
@@ -149,6 +162,7 @@ export function DashboardView({
   onGenerate,
   projects = [],
   projectsLoading = false,
+  openingProjectId = null,
   storageInfo = null,
   onOpenProject,
   onRenameProject,
@@ -313,6 +327,9 @@ export function DashboardView({
       </aside>
 
       <main className="dashboard">
+        {errorMessage && !showUploadView && (
+          <div className="alert-banner" style={{ marginBottom: 14 }}>{errorMessage}</div>
+        )}
         {section === 'home' && (
           <>
             <section className="dash-welcome">
@@ -355,6 +372,7 @@ export function DashboardView({
                     <ProjectCard
                       key={p.id}
                       project={p}
+                      openingProjectId={openingProjectId}
                       onOpen={(id) => onOpenProject?.(id)}
                       onRename={handleOpenRename}
                       onDuplicate={(id) => onDuplicateProject?.(id)}
@@ -638,6 +656,7 @@ export function DashboardView({
                     <ProjectCard
                       key={p.id}
                       project={p}
+                      openingProjectId={openingProjectId}
                       onOpen={(id) => onOpenProject?.(id)}
                       onRename={handleOpenRename}
                       onDuplicate={(id) => onDuplicateProject?.(id)}

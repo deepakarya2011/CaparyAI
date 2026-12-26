@@ -532,4 +532,108 @@ describe('CaparyAI App', () => {
     expect(screen.getByLabelText('Search projects')).toBeTruthy();
     expect(screen.getByLabelText('Sort projects')).toBeTruthy();
   });
+
+  it('opens and edits a saved project and restores transcript in the studio editor', async () => {
+    const savedSummary = {
+      id: 'proj12345678',
+      name: 'Alpha Reel',
+      original_filename: 'alpha.mp4',
+      media_id: 'media-alpha',
+      duration: 12,
+      width: 1080,
+      height: 1920,
+      fps: 30,
+      language: 'hinglish',
+      status: 'Saved',
+      caption_count: 1,
+      has_thumbnail: false,
+      thumbnail_url: null,
+      file_size_bytes: 5 * 1024 * 1024,
+      created_at: 1700000000,
+      updated_at: 1700000500,
+    };
+    const savedDetail = {
+      ...savedSummary,
+      stream_url: '/api/media/media-alpha',
+      preview_url: '/api/media/media-alpha/preview?quality=auto',
+      selected_template_id: 'non-existent-template-id',
+      caption_style: null,
+      user_overrides: null,
+      aspect_ratio: '9:16',
+      vad_enabled: true,
+      word_group_mode: 'auto',
+      captions_visible: true,
+      segments: [{ id: 'seg-1', start: 0, end: 2.5, text: 'Namaste dosto welcome back' }],
+      raw_segments: [{ id: 'seg-1', start: 0, end: 2.5, text: 'Namaste dosto welcome back' }],
+      diagnostics: null,
+      coverage: null,
+      validation_warnings: [],
+    };
+    vi.stubGlobal('fetch', vi.fn(async (url) => {
+      const s = String(url);
+      if (s.includes('/api/projects/proj12345678')) {
+        return { ok: true, json: async () => savedDetail };
+      }
+      if (s.includes('/api/projects')) {
+        return { ok: true, json: async () => ({ projects: [savedSummary], storage: { total_projects: 1, total_project_bytes: 5 * 1024 * 1024 } }) };
+      }
+      if (s.includes('/proxy')) {
+        return { ok: true, json: async () => ({ tier: 'original', ready: true }) };
+      }
+      return { ok: true, json: async () => ({ status: 'ok', hardware: { device: 'cpu', compute_type: 'int8', default_model: 'small' } }) };
+    }));
+
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: /My Projects/i }));
+    await waitFor(() => expect(screen.getByText('Alpha Reel')).toBeTruthy());
+
+    // Open button restores editor with transcript
+    fireEvent.click(screen.getByRole('button', { name: 'Open' }));
+    await waitFor(() => expect(screen.getByDisplayValue('Namaste dosto welcome back')).toBeTruthy());
+
+    // Go back and click Edit button
+    fireEvent.click(screen.getByRole('button', { name: /Back/i }));
+    await waitFor(() => expect(screen.getByText('Alpha Reel')).toBeTruthy());
+    fireEvent.click(screen.getByRole('button', { name: 'Edit' }));
+    await waitFor(() => expect(screen.getByDisplayValue('Namaste dosto welcome back')).toBeTruthy());
+  });
+
+  it('shows visible error on My Projects view if opening a saved project fails', async () => {
+    const savedSummary = {
+      id: 'projfail0001',
+      name: 'Broken Reel',
+      original_filename: 'broken.mp4',
+      duration: 5,
+      width: 1080,
+      height: 1920,
+      fps: 30,
+      language: 'en',
+      status: 'Saved',
+      caption_count: 1,
+      has_thumbnail: false,
+      thumbnail_url: null,
+      file_size_bytes: 1024,
+      created_at: 1700000000,
+      updated_at: 1700000500,
+    };
+    vi.stubGlobal('fetch', vi.fn(async (url) => {
+      const s = String(url);
+      if (s.includes('/api/projects/projfail0001')) {
+        return { ok: false, status: 404, json: async () => ({ detail: 'Project not found' }) };
+      }
+      if (s.includes('/api/projects')) {
+        return { ok: true, json: async () => ({ projects: [savedSummary], storage: { total_projects: 1, total_project_bytes: 1024 } }) };
+      }
+      return { ok: true, json: async () => ({ status: 'ok', hardware: { device: 'cpu', compute_type: 'int8', default_model: 'small' } }) };
+    }));
+
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: /My Projects/i }));
+    await waitFor(() => expect(screen.getByText('Broken Reel')).toBeTruthy());
+
+    fireEvent.click(screen.getByRole('button', { name: 'Open' }));
+    await waitFor(() => expect(screen.getByText('Project not found')).toBeTruthy());
+    // Open button is re-enabled after error
+    expect(screen.getByRole('button', { name: 'Open' }).disabled).toBe(false);
+  });
 });

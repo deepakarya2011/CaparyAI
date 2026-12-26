@@ -100,6 +100,7 @@ export function App() {
 
   const [savedProjects, setSavedProjects] = useState([]);
   const [projectsLoading, setProjectsLoading] = useState(false);
+  const [openingProjectId, setOpeningProjectId] = useState(null);
   const [storageInfo, setStorageInfo] = useState(null);
   const [saveState, setSaveState] = useState('idle');
   const saveTimerRef = useRef(null);
@@ -777,16 +778,17 @@ export function App() {
   });
 
   const handleOpenProject = async (projectId) => {
+    if (!projectId || openingProjectId) return;
     setErrorMessage('');
+    setOpeningProjectId(projectId);
     try {
       const data = await getProject(projectId);
       dirtyRef.current = false;
       setSaveState('saved');
-      const tplId = data.selected_template_id && TEMPLATE_BY_ID.has(data.selected_template_id)
-        ? data.selected_template_id
-        : ORIGINAL_TEMPLATES[0].id;
+      const hasTpl = Boolean(data.selected_template_id && Object.prototype.hasOwnProperty.call(TEMPLATE_BY_ID, data.selected_template_id));
+      const tplId = hasTpl ? data.selected_template_id : ORIGINAL_TEMPLATES[0].id;
       const overrides = data.user_overrides || DEFAULT_USER_OVERRIDES;
-      const baseStyle = data.caption_style || TEMPLATE_BY_ID.get(tplId)?.style || ORIGINAL_TEMPLATES[0].style;
+      const baseStyle = data.caption_style || TEMPLATE_BY_ID[tplId]?.style || ORIGINAL_TEMPLATES[0].style;
       setSelectedTemplateId(tplId);
       setUserOverrides(overrides);
       setCaptionStyle(resolveEffectiveStyle(baseStyle, overrides));
@@ -801,6 +803,11 @@ export function App() {
       setDiagnostics(data.diagnostics || null);
       setCoverageInfo(data.coverage || null);
       setValidationWarnings(data.validation_warnings || []);
+      setHinglishWarning('');
+      setRepairStatus(null);
+      setPendingRepair(null);
+      setProxyState(null);
+      setActiveMode('captions');
       setPast([]);
       setFuture([]);
       setCurrentTime(0);
@@ -824,6 +831,8 @@ export function App() {
       });
     } catch (err) {
       setErrorMessage(err?.message || 'Could not open saved project.');
+    } finally {
+      setOpeningProjectId(null);
     }
   };
 
@@ -899,6 +908,7 @@ export function App() {
           onGenerate={handleGenerateProject}
           projects={savedProjects}
           projectsLoading={projectsLoading}
+          openingProjectId={openingProjectId}
           storageInfo={storageInfo}
           onOpenProject={handleOpenProject}
           onRenameProject={handleRenameProject}
