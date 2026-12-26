@@ -31,6 +31,43 @@
 
 ---
 
+## Download CaparyAI for Windows
+
+**Get CaparyAI Desktop for Windows 10/11 (64-bit)**
+
+<p align="center">
+  <a href="https://github.com/deepakarya2011/CaparyAI/releases/download/v2.0.0/CaparyAI-Setup.exe">
+    <img src="https://img.shields.io/badge/Download_CaparyAI_for_Windows-(.exe)-ff8a1f?style=for-the-badge&logo=windows&logoColor=white" alt="Download CaparyAI for Windows (.exe)" />
+  </a>
+</p>
+
+- **Primary (Installer):** [Download CaparyAI for Windows (.exe)](https://github.com/deepakarya2011/CaparyAI/releases/download/v2.0.0/CaparyAI-Setup.exe) — `CaparyAI-Setup.exe` (~126.93 MB)
+- **Alternative (Portable):** [Download CaparyAI Portable (.exe)](https://github.com/deepakarya2011/CaparyAI/releases/download/v2.0.0/CaparyAI-Portable.exe) — `CaparyAI-Portable.exe` (~115.70 MB, run without installing)
+- **All Releases:** [GitHub Releases (`v2.0.0`)](https://github.com/deepakarya2011/CaparyAI/releases/tag/v2.0.0)
+
+### How to Install
+
+1. Click **Download CaparyAI for Windows**.
+2. Download `CaparyAI-Setup.exe`.
+3. Double-click the downloaded file.
+4. Follow the installation wizard (you can choose your installation directory).
+5. Launch **CaparyAI** from the Desktop shortcut or Start Menu.
+
+> **Automatic Startup:** CaparyAI starts its local FastAPI backend automatically on a secure `127.0.0.1` port when you open the app — no terminal, PowerShell, or manual server commands required. *(If Windows SmartScreen appears, click **More info → Run anyway**, as this build is currently unsigned.)*
+
+### Installation Requirements
+
+> **Important:** The Windows installer is **not** fully standalone. External runtime dependencies below are required so the installer stays compact and complies with third-party binary redistribution licenses.
+
+- **OS:** Windows 10 or Windows 11 (64-bit)
+- **Python 3.10+ & Backend Packages:** Required on the system (`pip install -r backend/requirements.txt`). Optional Playwright Chromium is needed for frame-accurate caption overlay exports (`pip install playwright && python -m playwright install chromium`).
+- **FFmpeg & FFprobe:** Must be installed and available on system `PATH` (or in `C:\ffmpeg\bin` / `D:\ffmpeg\bin`, or pointed to via `CAPARY_FFMPEG_DIR`).
+- **NVIDIA GPU / CUDA (Optional):** Accelerated transcription (`large-v3-turbo` `int8_float16`) and NVENC export are used automatically when supported hardware and drivers are present. Otherwise, CaparyAI falls back to CPU (`int8`) and software video encoding (`libx264` / `libx265`).
+- **Whisper Model Cache:** The `large-v3-turbo` model (~1.5 GB) is **not** bundled in the installer. CaparyAI reuses your existing HuggingFace cache (`%USERPROFILE%\.cache\huggingface\hub`, or `HF_HOME` / `CAPARY_MODELS_DIR`) and downloads models only when missing.
+- **Persistent User Data:** Projects, transcripts, exports, logs, and optional `.env` are stored in `%LOCALAPPDATA%\CaparyAI\` and are preserved across updates and uninstalls.
+
+---
+
 ## About CaparyAI
 
 **CaparyAI** is a local-first AI video captioning and editing studio built with **React + Vite** and **Python + FastAPI + Faster-Whisper + FFmpeg**. It lets creators transcribe local videos with word-level timestamps, convert Devanagari Hindi transcripts into natural Roman Hinglish via the Google Gemini API, save and reopen projects persistently via SQLite, customize styled caption templates, and export videos up to **4K (2160p) at 60 FPS**.
@@ -107,29 +144,9 @@ From `frontend/src/constants/presets.js`:
 
 ---
 
-## Windows Desktop Application (v2.0.0)
+## Developer Setup (Run From Source)
 
-CaparyAI V2 is also available as a **Windows Desktop Application** packaged with **Electron** and **electron-builder**. Double-clicking the `CaparyAI` desktop shortcut automatically starts the local FastAPI backend on a free `127.0.0.1` port, displays a branded splash screen, waits for `/api/system/health`, and opens the Studio UI with no visible terminal windows.
-
-- **Latest Release:** [CaparyAI V2 — Windows Desktop Release (`v2.0.0`)](https://github.com/deepakarya2011/CaparyAI/releases/tag/v2.0.0)
-- **Installer:** `CaparyAI-Setup.exe` (~126.93 MB) — custom install directory, Desktop & Start Menu shortcuts, uninstaller that preserves user data.
-- **Portable:** `CaparyAI-Portable.exe` (~115.70 MB) — run without installation.
-- **Desktop Requirements:** Windows 10/11 (x64), Python 3.10+ with `backend/requirements.txt` (optional `playwright` + Chromium for overlay export), and FFmpeg/FFprobe on `PATH`.
-- **Persistent User Data:** Projects, exports, logs, and optional `.env` are stored in `%LOCALAPPDATA%\CaparyAI\` (preserved across upgrades and uninstall).
-- **Model Cache:** Reuses `%USERPROFILE%\.cache\huggingface\hub` (`large-v3-turbo` is not bundled inside the installer).
-
-For desktop build commands, GPU compatibility, and packaging details, see [docs/DESKTOP_BUILD.md](docs/DESKTOP_BUILD.md).
-
-```powershell
-# Build Windows NSIS installer + Portable EXE from source
-npm run dist:all
-```
-
----
-
-## Installation Guide (From Source)
-
-For detailed setup (including FFmpeg, CUDA, and Playwright Chromium), see [docs/INSTALLATION.md](docs/INSTALLATION.md).
+For desktop packaging details (`npm run dist:all`), GPU compatibility, and build instructions, see [docs/DESKTOP_BUILD.md](docs/DESKTOP_BUILD.md). For detailed dev setup (including FFmpeg, CUDA, and Playwright Chromium), see [docs/INSTALLATION.md](docs/INSTALLATION.md).
 
 ### 1. Install Frontend Dependencies
 
