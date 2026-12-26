@@ -6,12 +6,21 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 BACKEND_ROOT = Path(__file__).resolve().parents[1]
-STORAGE_DIR = BACKEND_ROOT / "storage"
+
+
+def _env_path(var: str, default: Path) -> Path:
+    val = os.environ.get(var, "").strip()
+    return Path(val).expanduser().resolve() if val else default
+
+
+STORAGE_DIR = _env_path("CAPARY_STORAGE_DIR", BACKEND_ROOT / "storage")
 UPLOADS_DIR = STORAGE_DIR / "uploads"
 EXPORTS_DIR = STORAGE_DIR / "exports"
-DATA_DIR = PROJECT_ROOT / "data"
+DATA_DIR = _env_path("CAPARY_DATA_DIR", PROJECT_ROOT / "data")
 PROJECTS_DIR = DATA_DIR / "projects"
 PROJECTS_DB_PATH = DATA_DIR / "projects.db"
+ENV_PATH = _env_path("CAPARY_ENV_PATH", PROJECT_ROOT / ".env")
+FRONTEND_DIST_DIR = _env_path("CAPARY_FRONTEND_DIST", PROJECT_ROOT / "frontend" / "dist")
 
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
 
@@ -23,9 +32,12 @@ def ensure_storage_dirs() -> None:
 
 
 def load_env() -> None:
-    for candidate in (PROJECT_ROOT / ".env", BACKEND_ROOT / ".env"):
-        if not candidate.is_file():
+    candidates = [ENV_PATH, PROJECT_ROOT / ".env", BACKEND_ROOT / ".env"]
+    seen: set[Path] = set()
+    for candidate in candidates:
+        if candidate in seen or not candidate.is_file():
             continue
+        seen.add(candidate)
         try:
             for line in candidate.read_text(encoding="utf-8").splitlines():
                 stripped = line.strip()

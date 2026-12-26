@@ -1,9 +1,11 @@
 {
   "name": "caparyai",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
+  "main": "electron/main.cjs",
   "description": "CaparyAI — Local-first AI video captioning studio (React + FastAPI + Faster-Whisper + FFmpeg)",
+  "author": "CaparyAI",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "node scripts/dev.mjs",
@@ -11,6 +13,87 @@
     "build": "npm --prefix frontend run build",
     "test:frontend": "npm --prefix frontend run test",
     "test:backend": "python -m pytest backend/tests -v",
-    "test": "npm run test:frontend && npm run test:backend"
+    "test": "npm run test:frontend && npm run test:backend",
+    "electron:dev": "npm run build && electron .",
+    "dist": "npm run build && electron-builder --win nsis",
+    "dist:portable": "npm run build && electron-builder --win portable",
+    "dist:all": "npm run build && electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.caparyai.desktop",
+    "productName": "CaparyAI",
+    "copyright": "Copyright © 2026 CaparyAI",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "build/icon.ico",
+      "build/icon.png",
+      "build/splash-logo.png",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "frontend/dist",
+        "to": "frontend/dist"
+      },
+      {
+        "from": "backend",
+        "to": "backend",
+        "filter": [
+          "app/**/*",
+          "assets/**/*",
+          "run_server.py",
+          "requirements.txt",
+          "!**/__pycache__/**",
+          "!**/*.pyc",
+          "!storage/**",
+          "!tests/**",
+          "!.pytest_cache/**"
+        ]
+      },
+      {
+        "from": "build",
+        "to": "build",
+        "filter": [
+          "icon.ico",
+          "icon.png",
+          "splash-logo.png"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "artifactName": "CaparyAI-Setup.exe",
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CaparyAI",
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico"
+    },
+    "portable": {
+      "artifactName": "CaparyAI-Portable.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
   }
 }

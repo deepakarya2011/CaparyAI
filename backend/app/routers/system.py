@@ -6,7 +6,7 @@ import os
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 
-from app.config import PROJECT_ROOT, get_gemini_api_key, get_gemini_model
+from app.config import ENV_PATH, get_gemini_api_key, get_gemini_model
 from app.services.hardware import detect_hardware
 from app.services.media import detect_ffmpeg_encoders, find_binary
 from app.services.video_capabilities import detect_video_capabilities
@@ -18,6 +18,40 @@ class GeminiKeyPayload(BaseModel):
     api_key: str
     model: str | None = None
     validate_key: bool = True
+
+
+@router.get("/health")
+def system_health():
+    """Lightweight readiness probe used by the desktop shell during startup."""
+    return {"status": "ok", "version": "2.0.0"}
+
+
+@router.get("/models")
+def model_cache_status():
+    """Report which Faster-Whisper models are cached locally in HuggingFace hub."""
+    from pathlib import Path
+
+    hf_home = Path(os.environ.get("HF_HOME", str(Path.home() / ".cache" / "huggingface")))
+    hub_dir = hf_home / "hub"
+    known_models = [
+        ("large-v3-turbo", "mobiuslabsgmbh/faster-whisper-large-v3-turbo"),
+        ("large-v3", "Systran/faster-whisper-large-v3"),
+        ("medium", "Systran/faster-whisper-medium"),
+        ("small", "Systran/faster-whisper-small"),
+        ("tiny", "Systran/faster-whisper-tiny"),
+    ]
+    cached: dict[str, dict] = {}
+    for short_name, repo_id in known_models:
+        folder = hub_dir / f"models--{repo_id.replace('/', '--')}"
+        exists = folder.is_dir() and any(folder.rglob("model.bin"))
+        size_mb = 0.0
+        if folder.is_dir():
+            try:
+                size_mb = round(sum(f.stat().st_size for f in folder.rglob("*") if f.is_file()) / (1024 * 1024), 1)
+            except OSError:
+                pass
+        cached[short_name] = {"repo_id": repo_id, "cached": exists, "size_mb": size_mb}
+    return {"hf_hub_dir": str(hub_dir), "models": cached}
 
 
 @router.get("/status")
@@ -57,8 +91,8 @@ def save_gemini_key(payload: GeminiKeyPayload):
         raise HTTPException(status_code=400, detail="API key cannot be empty")
     model = (payload.model or "").strip() or get_gemini_model()
 
-    # Persist into CaparyAI/.env without exposing key in logs or responses
-    env_path = PROJECT_ROOT / ".env"
+    # Persist into active .env without exposing key in logs or responses
+    env_path = ENV_PATH
     existing_lines = env_path.read_text(encoding="utf-8").splitlines() if env_path.is_file() else []
     updated: list[str] = []
     seen_key, seen_model = False, False

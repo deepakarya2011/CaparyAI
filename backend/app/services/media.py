@@ -48,6 +48,14 @@ ALLOWED_FPS = {"original", "24", "25", "30", "50", "60"}
 
 
 def find_binary(name: str) -> str:
+    custom_dir = os.environ.get("CAPARY_FFMPEG_DIR", "").strip()
+    if custom_dir:
+        candidate = os.path.join(custom_dir, f"{name}.exe")
+        if os.path.isfile(candidate):
+            return candidate
+        candidate_noext = os.path.join(custom_dir, name)
+        if os.path.isfile(candidate_noext):
+            return candidate_noext
     found = shutil.which(name)
     if found:
         return found

@@ -60,9 +60,9 @@ class FontVerificationError(RuntimeError):
 
 
 def dist_dir() -> Path:
-    from app.config import PROJECT_ROOT
+    from app.config import FRONTEND_DIST_DIR
 
-    return PROJECT_ROOT / "frontend" / "dist"
+    return FRONTEND_DIST_DIR
 
 
 def export_available() -> bool:

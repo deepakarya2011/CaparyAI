@@ -107,7 +107,27 @@ From `frontend/src/constants/presets.js`:
 
 ---
 
-## Installation Guide
+## Windows Desktop Application (v2.0.0)
+
+CaparyAI V2 is also available as a **Windows Desktop Application** packaged with **Electron** and **electron-builder**. Double-clicking the `CaparyAI` desktop shortcut automatically starts the local FastAPI backend on a free `127.0.0.1` port, displays a branded splash screen, waits for `/api/system/health`, and opens the Studio UI with no visible terminal windows.
+
+- **Latest Release:** [CaparyAI V2 — Windows Desktop Release (`v2.0.0`)](https://github.com/deepakarya2011/CaparyAI/releases/tag/v2.0.0)
+- **Installer:** `CaparyAI-Setup.exe` (~126.93 MB) — custom install directory, Desktop & Start Menu shortcuts, uninstaller that preserves user data.
+- **Portable:** `CaparyAI-Portable.exe` (~115.70 MB) — run without installation.
+- **Desktop Requirements:** Windows 10/11 (x64), Python 3.10+ with `backend/requirements.txt` (optional `playwright` + Chromium for overlay export), and FFmpeg/FFprobe on `PATH`.
+- **Persistent User Data:** Projects, exports, logs, and optional `.env` are stored in `%LOCALAPPDATA%\CaparyAI\` (preserved across upgrades and uninstall).
+- **Model Cache:** Reuses `%USERPROFILE%\.cache\huggingface\hub` (`large-v3-turbo` is not bundled inside the installer).
+
+For desktop build commands, GPU compatibility, and packaging details, see [docs/DESKTOP_BUILD.md](docs/DESKTOP_BUILD.md).
+
+```powershell
+# Build Windows NSIS installer + Portable EXE from source
+npm run dist:all
+```
+
+---
+
+## Installation Guide (From Source)
 
 For detailed setup (including FFmpeg, CUDA, and Playwright Chromium), see [docs/INSTALLATION.md](docs/INSTALLATION.md).
 
